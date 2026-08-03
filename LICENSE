@@ -1,0 +1,77 @@
+VaultIndex Beta Evaluation Licence
+Version 1.0
+Effective date: 2026-08-01
+
+Copyright (c) 2026 Dave Caddick. All rights reserved.
+
+1. Scope
+
+This licence applies to the VaultIndex application, packaging scripts, web user
+interface, documentation, and other original VaultIndex materials distributed by
+Dave Caddick during the private Beta period.
+
+This licence does not apply to third-party software, models, runtimes, libraries,
+or other components included with or used by VaultIndex. Those components remain
+under their own licences. See THIRD-PARTY-NOTICES.md.
+
+2. Beta Evaluation Permission
+
+Dave Caddick grants invited Beta testers a limited, personal, non-exclusive,
+non-transferable, revocable permission to install and use the VaultIndex Beta
+package solely to evaluate VaultIndex on their own QNAP NAS or other approved
+test environment.
+
+3. Restrictions
+
+Unless Dave Caddick gives prior written permission, Beta testers must not:
+
+- redistribute, publish, mirror, sell, rent, lease, sublicense, or otherwise make
+  the VaultIndex Beta package available to anyone else;
+- operate VaultIndex as a hosted service for third parties;
+- remove or obscure product, copyright, licence, or third-party notice text;
+- use the Beta package outside the agreed Beta testing purpose; or
+- reverse engineer, decompile, or disassemble VaultIndex application code except
+  to the extent that such a restriction is not permitted by applicable law or
+  conflicts with rights granted by third-party open-source components.
+
+4. Feedback and Privacy
+
+Feedback, bug reports, screenshots, logs, configuration snippets, and database
+diagnostics are voluntary. Testers should review anything they share because file
+paths, photo metadata, logs, and screenshots may reveal private information about
+their library, NAS, network, people, places, or household.
+
+5. Data and Backups
+
+VaultIndex is a Beta product. Testers are responsible for maintaining their own
+backups and for deciding which folders VaultIndex may scan. VaultIndex is intended
+to avoid modifying original photos, but no Beta software should be treated as a
+substitute for verified backups.
+
+6. No Warranty
+
+VaultIndex Beta is provided "as is" and "as available", without warranties or
+conditions of any kind, whether express, implied, statutory, or otherwise,
+including warranties of merchantability, fitness for a particular purpose,
+non-infringement, availability, accuracy, or error-free operation.
+
+7. Limitation of Liability
+
+To the maximum extent permitted by law, Dave Caddick is not liable for any direct,
+indirect, incidental, special, consequential, exemplary, or punitive damages, or
+for loss of data, photos, metadata, profits, goodwill, business interruption, or
+NAS availability, arising from or related to the VaultIndex Beta.
+
+8. Termination
+
+This Beta permission ends automatically if a tester breaches this licence or when
+Dave Caddick ends the private Beta. On termination, testers must stop using the
+Beta package and delete any non-public Beta package copies they control, while
+retaining any rights they have under third-party component licences.
+
+9. Post-Beta Open-Source Intention
+
+The current intention is to release VaultIndex under the Apache License 2.0 after
+the Beta, subject to final release review. That intention is not a present
+Apache-2.0 licence grant for the Beta package or private source repository.
+
